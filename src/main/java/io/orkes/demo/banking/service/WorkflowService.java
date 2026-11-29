@@ -12,8 +12,8 @@ import org.springframework.stereotype.Service;
 
 import com.netflix.conductor.common.metadata.workflow.StartWorkflowRequest;
 
-import io.orkes.conductor.client.WorkflowClient;
-import io.orkes.conductor.common.model.WorkflowRun;
+import com.netflix.conductor.client.http.WorkflowClient;
+import org.conductoross.conductor.common.model.WorkflowRun;
 import io.orkes.demo.banking.pojos.DepositDetail;
 import lombok.AllArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
