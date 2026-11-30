@@ -5,7 +5,7 @@ Este es un ejemplo de uso para la orquestación de microservicios con [Conductor
 # Pre-requisitos
 1. Docker
 2. Servidor Conductor funcionando en local
-3. Entornos Maven y Java 
+3. Entornos Maven y Java 21 o superior
 
 # Cómo se prueba
 
